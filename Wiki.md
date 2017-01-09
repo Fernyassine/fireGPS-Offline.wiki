@@ -8,30 +8,30 @@ Nous avons donc utilisé l'API de cartographie Open Street Map, essentiellement 
 
 ## 1) Description
 
-Open Street Map peut être utilisé offline, sans connexion internet sous plusieurs moyens. En fait, quelques offres online peuvent être largement supérieurs aux autre fournisseurs de données de carte, parce que Open Street Map est libre(aucun coût) et qu'il est libre de télécharger des données en masse. Alors que les fournisseurs de données de cartes commerciaux,vont souvent délibérément utiliser des barrières technique pour limite le stockage ou distribution de leur données.
+Open Street Map peut être utilisé offline, sans connexion internet sous plusieurs moyens. En fait, quelques offres online peuvent être largement supérieurs aux autre fournisseurs de données de carte, parce que Open Street Map est libre(aucun coût) et qu'il est libre de télécharger des données en masse. Alors que les fournisseurs de données de cartes commerciaux,vont souvent délibérément utiliser des barrières technique pour limité le stockage ou distribution de leurs données.
 
-Travailler offline est utile pour toute sortes de raison. Le stockage local est souvent plus rapide que faire des requête Internet. Pour travailler dans des localisations rurales où la connexion 3G est non fiable ou sous-terraine (par exemple le métro), Open Street map peut être utilisé dans le monde qui se développe, et dans des zones de catastrophes où on n'a pas accès à Internet.
+Travailler offline est utile pour toute sortes de raison. Le stockage local est souvent plus rapide que faire des requête Internet. Pour travailler dans des localisations rurales où la connexion 3G est non fiable ou sous-terraine (par exemple le métro), Open Street map peut être utilisé dans le monde qui se développe, et dans des zones de catastrophes où l'on n'a pas accès à Internet.
 
 ## 2) Téléchargement  de données
-Il est possible de télécharger les données des cartes d'Open Street Map d'un certain nombre de façon. Les données sont disponible et il est possible de sélectionner une zone plus petite. Les données viennent en général sous format XML formaté en .osm. 
+Il est possible de télécharger les données des cartes d'Open Street Map d'un certain nombre de façon. Les données sont disponible et il est possible de sélectionner une zone plus petite. Les données viennent en général sous un format XML formaté en .osm. 
 Il faut cependant être au courant que : 
-- La planète entière représente une énorme quantité de données. Il faut commencer par extraire des régions pour être sûr que ça marche, sachant que la conversion des fichiers des base de données sont très longues et utilise beaucoup de ressources.
-- Open Street Map est un projet fédératif ce qui veut dire que beaucoup de ressources sont approvisionnées par un tiers. Les servers officiels ne sont pas des data-center énormes et n'ont pas de ressources illimitées, ils sont plutôt dédiés à garder les données synchronisées.
+- La planète entière représente une énorme quantité de données. Il faut commencer par extraire des régions pour être sûr que ça marche, sachant que la conversion des fichiers des base de données est très longues et utilise beaucoup de ressources.
+- Open Street Map est un projet fédératif ce qui veut dire que beaucoup de ressources sont approvisionnées par un tiers. Les serveurs officiels ne sont pas des data-center énormes et n'ont pas de ressources illimitées, ils sont plutôt dédiés à garder les données synchronisées.
 
 # III) Développement
 ## 1) Logiciel Utilisé 
 ### a) Mozilla Nightly (https://www.mozilla.org/fr/firefox/channel/desktop/#nightly)
-Nous avons utilisé le logiciel Nightly qui est un équivalent à FireFox mais qui dispose de l'outil de développement pour mobile et de FireFox OS mis à disposition par mozilla. Celui-ci permet de déployer l'emulateur avec la version souhaité du téléphone et de tester l'application
+Nous avons utilisé le logiciel Nightly qui est un équivalent à FireFox mais qui dispose de l'outil de développement pour mobile et de FireFox OS mis à disposition par mozilla. Celui-ci permet de déployer l’émulateur avec la version souhaitée du téléphone et de tester l'application
 ![](http://www.developpez.com/public/images/news/webedi.png)
 
 ### b) Maperitive (http://maperitive.net/)
 Maperitive est une application qui affiche les carte en temps réel en utilisant OSM et d'autres sources de données.
 Pour obtenir les données, il faut un fichier osm. Il y a beaucoup de façon d'en obtenir : 
-Télécharger une zone en JOSM et le sauvegarder chez GeoFabrik. Il ne faut pas utiliser de trop grande zones car Maperitive charge toute les données dans la mémoire.
+Télécharger une zone en JOSM et le sauvegarder chez GeoFabrik. Il ne faut pas utiliser de trop grandes zones car Maperitive charge toute les données dans la mémoire.
 ![](https://i.ytimg.com/vi/LdjXKa5vBeU/maxresdefault.jpg)
 
 ## 2) GeoFabrik (http://download.geofabrik.de/)
-Nous avons utilisé le site de géofabrik pour obtenir les données des cartes necessaires aux API pour les convertir en image. Le site extrait, and crée les geodata en coupants les fichiers, cartes, tiles. Ils fournissent aussi de l'aide aux utilisateurs d'Open Street Map.
+Nous avons utilisé le site de géofabrik pour obtenir les données des cartes nécessaires aux API pour les convertir en image. Le site extrait et crée les geodata en coupants les fichiers, cartes, tiles. Ils fournissent aussi de l'aide aux utilisateurs d'Open Street Map.
 ![](http://learnosm.org/images/osm-data/geofabrik-asia.png)
 
 ## 3) Leaflet API
