@@ -38,7 +38,7 @@ Nous avons utilisé le site de géofabrik pour obtenir les données des cartes n
 Leaflet est la librairie Javascript open source dominante pour les cartes interactives sur mobile. Avec une taille de 33Ko de JavaScript, l'API possède toutes les fonctionnalités minimum nécessaires.
 Leaflet est designé avec simplicité, de la performance et facile d'utilisation. Il marche avec toute les plateformes mobiles, et peut accueillir des plugins, possède une documentation de l'API riche, et un code source assez lisible.
 
-## 4) D3.js
+## 4) D3.js (https://github.com/d3/d3)
 D3 (Data-Driven Documents ou D3.js) est une librairie JavaScript pour visualiser les données en utilisant le web standard. D3 aide à amener les données à exister en utilisant le SVG, Canvas et HTML. D3 combine une visualisation puissante et une interaction technique avec une approche commandée par les données à une manipulation DOM, donnant une capacité complète des navigateurs modernes et la liberté de designer la vrai visualisation de l'interface pour la donnée.
 
 # IV) Avancement du projet
