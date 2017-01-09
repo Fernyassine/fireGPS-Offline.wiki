@@ -14,3 +14,8 @@ Il est possible de télécharger les données des cartes d'Open Street Map d'un 
 Il faut cependant être au courant que : 
 - La planète entière représente une énorme quantité de données. Il faut commencer par extraire des régions pour être sûr que ça marche, sachant que la conversion des fichiers des base de données sont très longues et utilise beaucoup de ressources.
 - Open Street Map est un projet fédératif ce qui veut dire que beaucoup de ressources sont approvisionnées par un tiers. Les servers officiels ne sont pas des data-center énormes et n'ont pas de ressources illimitées, ils sont plutôt dédiés à garder les données synchronisées.
+
+Logiciel Utilisé (https://www.mozilla.org/fr/firefox/channel/desktop/#nightly)
+Nous avons utilisé le logiciel Nightly qui est un équivalent à FireFox mais qui dispose de l'outil de développement pour mobile et de FireFox OS mis à disposition par mozilla. Celui-ci permet de déployer l'emulateur avec la version souhaité du téléphone et de tester l'application
+![](http://www.developpez.com/public/images/news/webedi.png)
+
