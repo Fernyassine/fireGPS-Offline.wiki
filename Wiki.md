@@ -21,3 +21,5 @@ Nous avons utilisé le logiciel Nightly qui est un équivalent à FireFox mais q
 ![](http://www.developpez.com/public/images/news/webedi.png)
 
 # IV) Leaflet
+Leaflet est la librairie Javascript open source dominante pour les cartes interactives sur mobile. Avec une taille de 33Ko de JavaScript, l'API possède toutes les fonctionnalités minimum nécessaires.
+Leaflet est designé avec simplicité, de la performance et facile d'utilisation. Il marche avec toute les plateformes mobiles, et peut accueillir des plugins, possède une documentation de l'API riche, et un code source assez lisible.
