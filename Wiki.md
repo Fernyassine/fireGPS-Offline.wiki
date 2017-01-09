@@ -17,10 +17,19 @@ Il faut cependant être au courant que :
 
 # III) Développement
 ## 1) Logiciel Utilisé 
+### a) Mozilla Nightly
 (https://www.mozilla.org/fr/firefox/channel/desktop/#nightly)
 Nous avons utilisé le logiciel Nightly qui est un équivalent à FireFox mais qui dispose de l'outil de développement pour mobile et de FireFox OS mis à disposition par mozilla. Celui-ci permet de déployer l'emulateur avec la version souhaité du téléphone et de tester l'application
 ![](http://www.developpez.com/public/images/news/webedi.png)
 
-## 2) Leaflet
+### b) Maperitive
+Maperitive est une application qui affiche les carte en temps réel en utilisant OSM et d'autres sources de données.
+Pour obtenir les données, il faut un fichier osm. Il y a beaucoup de façon d'en obtenir : 
+Télécharger une zone en JOSM et le sauvegarder chez GeoFabrik. Il ne faut pas utiliser de trop grande zones car Maperitive charge toute les données dans la mémoire.
+![](https://i.ytimg.com/vi/LdjXKa5vBeU/maxresdefault.jpg)
+
+## 2) Leaflet API
 Leaflet est la librairie Javascript open source dominante pour les cartes interactives sur mobile. Avec une taille de 33Ko de JavaScript, l'API possède toutes les fonctionnalités minimum nécessaires.
 Leaflet est designé avec simplicité, de la performance et facile d'utilisation. Il marche avec toute les plateformes mobiles, et peut accueillir des plugins, possède une documentation de l'API riche, et un code source assez lisible.
+
+# IV) Problèmes rencontrés
