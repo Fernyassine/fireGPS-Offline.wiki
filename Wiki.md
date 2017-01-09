@@ -28,7 +28,11 @@ Pour obtenir les données, il faut un fichier osm. Il y a beaucoup de façon d'e
 Télécharger une zone en JOSM et le sauvegarder chez GeoFabrik. Il ne faut pas utiliser de trop grande zones car Maperitive charge toute les données dans la mémoire.
 ![](https://i.ytimg.com/vi/LdjXKa5vBeU/maxresdefault.jpg)
 
-## 2) Leaflet API
+## 2) GeoFabrik
+(http://download.geofabrik.de/). Nous avons utilisé le site de géofabrik pour obtenir les données des cartes necessaires aux API pour les convertir en image. Le site extrait, and crée les geodata en coupants les fichiers, cartes, tiles. Ils fournissent aussi de l'aide aux utilisateurs d'Open Street Map.
+
+
+## 3) Leaflet API
 Leaflet est la librairie Javascript open source dominante pour les cartes interactives sur mobile. Avec une taille de 33Ko de JavaScript, l'API possède toutes les fonctionnalités minimum nécessaires.
 Leaflet est designé avec simplicité, de la performance et facile d'utilisation. Il marche avec toute les plateformes mobiles, et peut accueillir des plugins, possède une documentation de l'API riche, et un code source assez lisible.
 
