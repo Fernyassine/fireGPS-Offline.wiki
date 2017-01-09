@@ -21,6 +21,6 @@ Il faut cependant être au courant que :
 Nous avons utilisé le logiciel Nightly qui est un équivalent à FireFox mais qui dispose de l'outil de développement pour mobile et de FireFox OS mis à disposition par mozilla. Celui-ci permet de déployer l'emulateur avec la version souhaité du téléphone et de tester l'application
 ![](http://www.developpez.com/public/images/news/webedi.png)
 
-## IV) Leaflet
+## 2) Leaflet
 Leaflet est la librairie Javascript open source dominante pour les cartes interactives sur mobile. Avec une taille de 33Ko de JavaScript, l'API possède toutes les fonctionnalités minimum nécessaires.
 Leaflet est designé avec simplicité, de la performance et facile d'utilisation. Il marche avec toute les plateformes mobiles, et peut accueillir des plugins, possède une documentation de l'API riche, et un code source assez lisible.
