@@ -3,6 +3,9 @@
 Nous avons bénéficié de l'ancien projet des M2 de l'année 2015-2016 : celui consistait à faire un GPS avec le système d'exploitation Firefox Os (HTML5 + CSS + JavaScript). Le but étant de faire fonctionner le projet en mode OFFLINE.
 
 # II) Open Street Map
+
+Nous avons donc utilisé l'API de cartographie Open Street Map, essentiellement car celle-ci est libre mais elle reste néanmoins très complète et peux même sur certains points rivaliser avec son concurrent google map.
+
 ## 1) Description
 
 Open Street Map peut être utilisé offline, sans connexion internet sous plusieurs moyens. En fait, quelques offres online peuvent être largement supérieurs aux autre fournisseurs de données de carte, parce que Open Street Map est libre(aucun coût) et qu'il est libre de télécharger des données en masse. Alors que les fournisseurs de données de cartes commerciaux,vont souvent délibérément utiliser des barrières technique pour limite le stockage ou distribution de leur données.
