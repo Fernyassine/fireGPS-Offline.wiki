@@ -1,8 +1,8 @@
-# Utilisation de l'ancien projet M2
+# I)Utilisation de l'ancien projet M2
 
 Nous avons bénéficié de l'ancien projet des M2 de l'année 2015-2016 : celui consistait à faire un GPS avec le système d'exploitation Firefox Os (HTML5 + CSS + JavaScript). Le but étant de faire fonctionner le projet en mode OFFLINE.
 
-# Open Street Map
+# II)Open Street Map
 ## 1) Description
 
 Open Street Map peut être utilisé offline, sans connexion internet sous plusieurs moyens. En fait, quelques offres online peuvent être largement supérieurs aux autre fournisseurs de données de carte, parce que Open Street Map est libre(aucun coût) et qu'il est libre de télécharger des données en masse. Alors que les fournisseurs de données de cartes commerciaux,vont souvent délibérément utiliser des barrières technique pour limite le stockage ou distribution de leur données.
@@ -15,9 +15,9 @@ Il faut cependant être au courant que :
 - La planète entière représente une énorme quantité de données. Il faut commencer par extraire des régions pour être sûr que ça marche, sachant que la conversion des fichiers des base de données sont très longues et utilise beaucoup de ressources.
 - Open Street Map est un projet fédératif ce qui veut dire que beaucoup de ressources sont approvisionnées par un tiers. Les servers officiels ne sont pas des data-center énormes et n'ont pas de ressources illimitées, ils sont plutôt dédiés à garder les données synchronisées.
 
-## 3) Logiciel Utilisé 
+# III) Logiciel Utilisé 
 (https://www.mozilla.org/fr/firefox/channel/desktop/#nightly)
 Nous avons utilisé le logiciel Nightly qui est un équivalent à FireFox mais qui dispose de l'outil de développement pour mobile et de FireFox OS mis à disposition par mozilla. Celui-ci permet de déployer l'emulateur avec la version souhaité du téléphone et de tester l'application
 ![](http://www.developpez.com/public/images/news/webedi.png)
 
-## 4) Leaflet
+# IV) Leaflet
