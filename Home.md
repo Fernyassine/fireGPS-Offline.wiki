@@ -4,6 +4,7 @@ Nous avons bénéficié de l'ancien projet des M2 de l'année 2015-2016 : celui 
 
 -Open Street Map
 1) Description
+
 Open Street Map peut être utilisé offline, sans connexion internet sous plusieurs moyens. En fait, quelques offres online peuvent être largement supérieurs aux autre fournisseurs de données de carte, parce que Open Street Map est libre(aucun coût) et qu'il est libre de télécharger des données en masse. Alors que les fournisseurs de données de cartes commerciaux,vont souvent délibérément utiliser des barrières technique pour limite le stockage ou distribution de leur données.
 
 Travailler offline est utile pour toute sortes de raison. Le stockage local est souvent plus rapide que faire des requête Internet. Pour travailler dans des localisations rurales où la connexion 3G est non fiable ou sous-terraine (par exemple le métro), Open Street map peut être utilisé dans le monde qui se développe, et dans des zones de catastrophes où on n'a pas accès à Internet.
