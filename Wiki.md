@@ -37,3 +37,4 @@ Leaflet est la librairie Javascript open source dominante pour les cartes intera
 Leaflet est designé avec simplicité, de la performance et facile d'utilisation. Il marche avec toute les plateformes mobiles, et peut accueillir des plugins, possède une documentation de l'API riche, et un code source assez lisible.
 
 # IV) Problèmes rencontrés
+Nous nous somme orientés vers l'approche de stocker les données brutes sur le mobile et les extraire à la volée coté client, mais cette opération génère un certain nombre d'image et coûte du processeur, et beaucoup de mémoire ce qui tend a manquer sur le mobile en générale, sachant qu'on a eu de sérieux problème de performance même sur ordinateur. Cependant les données de la planète entière représente une énorme quantité de données, on a par conséquent choisi de télécharger seulement une région de France et de travailler sur celle-ci.
