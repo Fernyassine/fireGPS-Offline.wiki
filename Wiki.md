@@ -45,7 +45,7 @@ D3 (Data-Driven Documents ou D3.js) est une librairie JavaScript pour visualiser
 Grâce à D3.js, le processus d'affichage se fait dans l'ordre suivant : 
 - récupération du XML effectuée
 - conversion du XML en GeoJSON
-- dessin en SCG 
+- dessin en SVG 
 - colorisation manuelle des bâtiments.
 
 # V) Problèmes rencontrés
