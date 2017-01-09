@@ -1,4 +1,4 @@
-# I)Utilisation de l'ancien projet M2
+# I) Utilisation de l'ancien projet M2
 
 Nous avons bénéficié de l'ancien projet des M2 de l'année 2015-2016 : celui consistait à faire un GPS avec le système d'exploitation Firefox Os (HTML5 + CSS + JavaScript). Le but étant de faire fonctionner le projet en mode OFFLINE.
 
@@ -15,11 +15,12 @@ Il faut cependant être au courant que :
 - La planète entière représente une énorme quantité de données. Il faut commencer par extraire des régions pour être sûr que ça marche, sachant que la conversion des fichiers des base de données sont très longues et utilise beaucoup de ressources.
 - Open Street Map est un projet fédératif ce qui veut dire que beaucoup de ressources sont approvisionnées par un tiers. Les servers officiels ne sont pas des data-center énormes et n'ont pas de ressources illimitées, ils sont plutôt dédiés à garder les données synchronisées.
 
-# III) Logiciel Utilisé 
+# III) Développement
+## 1) Logiciel Utilisé 
 (https://www.mozilla.org/fr/firefox/channel/desktop/#nightly)
 Nous avons utilisé le logiciel Nightly qui est un équivalent à FireFox mais qui dispose de l'outil de développement pour mobile et de FireFox OS mis à disposition par mozilla. Celui-ci permet de déployer l'emulateur avec la version souhaité du téléphone et de tester l'application
 ![](http://www.developpez.com/public/images/news/webedi.png)
 
-# IV) Leaflet
+## IV) Leaflet
 Leaflet est la librairie Javascript open source dominante pour les cartes interactives sur mobile. Avec une taille de 33Ko de JavaScript, l'API possède toutes les fonctionnalités minimum nécessaires.
 Leaflet est designé avec simplicité, de la performance et facile d'utilisation. Il marche avec toute les plateformes mobiles, et peut accueillir des plugins, possède une documentation de l'API riche, et un code source assez lisible.
