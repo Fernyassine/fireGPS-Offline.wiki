@@ -33,7 +33,7 @@ Télécharger une zone en JOSM et le sauvegarder chez GeoFabrik. Il ne faut pas 
 
 ## 2) GeoFabrik
 (http://download.geofabrik.de/). Nous avons utilisé le site de géofabrik pour obtenir les données des cartes necessaires aux API pour les convertir en image. Le site extrait, and crée les geodata en coupants les fichiers, cartes, tiles. Ils fournissent aussi de l'aide aux utilisateurs d'Open Street Map.
-
+![](http://learnosm.org/images/osm-data/geofabrik-asia.png)
 
 ## 3) Leaflet API
 Leaflet est la librairie Javascript open source dominante pour les cartes interactives sur mobile. Avec une taille de 33Ko de JavaScript, l'API possède toutes les fonctionnalités minimum nécessaires.
