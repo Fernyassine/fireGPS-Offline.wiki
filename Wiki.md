@@ -20,8 +20,7 @@ Il faut cependant être au courant que :
 
 # III) Développement
 ## 1) Logiciel Utilisé 
-### a) Mozilla Nightly
-(https://www.mozilla.org/fr/firefox/channel/desktop/#nightly)
+### a) Mozilla Nightly (https://www.mozilla.org/fr/firefox/channel/desktop/#nightly)
 Nous avons utilisé le logiciel Nightly qui est un équivalent à FireFox mais qui dispose de l'outil de développement pour mobile et de FireFox OS mis à disposition par mozilla. Celui-ci permet de déployer l'emulateur avec la version souhaité du téléphone et de tester l'application
 ![](http://www.developpez.com/public/images/news/webedi.png)
 
@@ -31,8 +30,8 @@ Pour obtenir les données, il faut un fichier osm. Il y a beaucoup de façon d'e
 Télécharger une zone en JOSM et le sauvegarder chez GeoFabrik. Il ne faut pas utiliser de trop grande zones car Maperitive charge toute les données dans la mémoire.
 ![](https://i.ytimg.com/vi/LdjXKa5vBeU/maxresdefault.jpg)
 
-## 2) GeoFabrik
-(http://download.geofabrik.de/). Nous avons utilisé le site de géofabrik pour obtenir les données des cartes necessaires aux API pour les convertir en image. Le site extrait, and crée les geodata en coupants les fichiers, cartes, tiles. Ils fournissent aussi de l'aide aux utilisateurs d'Open Street Map.
+## 2) GeoFabrik (http://download.geofabrik.de/)
+Nous avons utilisé le site de géofabrik pour obtenir les données des cartes necessaires aux API pour les convertir en image. Le site extrait, and crée les geodata en coupants les fichiers, cartes, tiles. Ils fournissent aussi de l'aide aux utilisateurs d'Open Street Map.
 ![](http://learnosm.org/images/osm-data/geofabrik-asia.png)
 
 ## 3) Leaflet API
