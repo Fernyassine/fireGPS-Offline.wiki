@@ -25,7 +25,7 @@ Il faut cependant être au courant que :
 Nous avons utilisé le logiciel Nightly qui est un équivalent à FireFox mais qui dispose de l'outil de développement pour mobile et de FireFox OS mis à disposition par mozilla. Celui-ci permet de déployer l'emulateur avec la version souhaité du téléphone et de tester l'application
 ![](http://www.developpez.com/public/images/news/webedi.png)
 
-### b) Maperitive
+### b) Maperitive (http://maperitive.net/)
 Maperitive est une application qui affiche les carte en temps réel en utilisant OSM et d'autres sources de données.
 Pour obtenir les données, il faut un fichier osm. Il y a beaucoup de façon d'en obtenir : 
 Télécharger une zone en JOSM et le sauvegarder chez GeoFabrik. Il ne faut pas utiliser de trop grande zones car Maperitive charge toute les données dans la mémoire.
