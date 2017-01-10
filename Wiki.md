@@ -1,6 +1,6 @@
 # I) Utilisation de l'ancien projet M2
 
-Nous avons bénéficié de l'ancien projet des M2 de l'année 2015-2016 : celui consistait à faire un GPS avec le système d'exploitation Firefox Os (HTML5 + CSS + JavaScript). Le but étant de faire fonctionner le projet en mode OFFLINE.
+Nous avons bénéficié de l'ancien projet des M2 de l'année 2015-2016 : celui consistait à faire un GPS avec le système d'exploitation Firefox Os (HTML5 + CSS + JavaScript). Le but étant de faire fonctionner le projet en mode OFFLINE. Le mode ONLINE fonctionne et nous avons décidé de nous servir de la plupart des API utilisées pour continuer ce projet.
 
 # II) Open Street Map
 
