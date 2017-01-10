@@ -43,7 +43,7 @@ D3 (Data-Driven Documents ou D3.js) est une librairie JavaScript pour visualiser
 
 # IV) Avancement du projet
 Les cartes étant très volumineuse, on décide d'en télécharger quelques unes sur Geofabrik. C'est alors qu'on utilise Maperitive pour générer les dossiers qui contiennent les cartes. Ces dossiers sont caractérises par l'arborescence suivante : zoom/x/y.png.
-Ainsi nous disposons de la "base de données locale" et en y indiquant son chemin (URL du dossiers tiles), l'API leaflet permet d'afficher toutes les cartes selon le zoom.
+Ainsi nous disposons de la "base de données locale" et en y indiquant son chemin (URL du dossiers tiles), l'API leaflet permet d'afficher toutes les cartes selon le zoom. Nous avons décidés de télécharger toutes les régions de France inférieures à 100Mo en .osm, car au delà il faudrait des PC avec beaucoup plus de mémoire pour générer les cartes. L'affichage se fait donc correctement pour des zooms situés de 7 à 11 avec un mode ne nécessitant pas Internet.
 
 # V) Problèmes rencontrés
 Nous nous somme orientés vers l'approche de stocker les données brutes sur le mobile et les extraire à la volée coté client, mais cette opération génère un certain nombre d'image et coûte du processeur, et beaucoup de mémoire ce qui tend a manquer sur le mobile en générale, sachant qu'on a eu de sérieux problème de performance même sur ordinateur. Cependant les données de la planète entière représente une énorme quantité de données, on a par conséquent choisi de télécharger seulement une région de France et de travailler sur celle-ci.
